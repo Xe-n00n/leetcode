@@ -16,8 +16,7 @@ class Solution:
             count_abc = k // lcm_abc
             return count_a + count_b + count_c + count_abc - count_ab - count_bc - count_ac 
          
-        lcm_bc = math.lcm(b, c)
-        right = n * math.lcm(lcm_bc, a)
+        right = n * min(a, b, c)
         left = 0 
         while left <= right:
             mid  = (left + right) // 2
