@@ -6,5 +6,4 @@ class Solution:
                 break
             else:
                 stack.append(num)
-        print(stack)
         return len(stack)
